@@ -1,0 +1,6 @@
+﻿faster-whisper
+soundcard
+numpy
+scipy
+PyQt6
+huggingface_hub

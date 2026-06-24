@@ -1,0 +1,6 @@
+﻿# Optional CUDA runtime packages for Windows/NVIDIA users.
+# Install these if faster-whisper cannot find CUDA/cuDNN DLLs.
+
+nvidia-cuda-runtime-cu12
+nvidia-cublas-cu12
+nvidia-cudnn-cu12

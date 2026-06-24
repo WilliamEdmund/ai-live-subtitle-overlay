@@ -1,0 +1,53 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime / logs / backups
+logs/
+backup_*/
+*.log
+
+# Local large model files and Hugging Face cache
+models/
+hf_cache/
+.cache/
+
+# Media / local test files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.wav
+*.mp3
+*.flac
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local private config
+.env
+.env.*
+local_settings.py
+
+# Temporary backup files
+*.before_*
+*.bak
+*.tmp
